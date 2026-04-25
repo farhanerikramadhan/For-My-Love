@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="hearts-container"></div>
+
+    <div id="app-container">
+
+        <section id="page-intro" class="page active">
+            <h1 class="title-font bounce-in">HALLO LOVE !!</h1>
+            <img src="snoopyflower.jpeg" alt="Snoopy Bunga" class="cute-img float-anim">
+            <p>I made something for you, wanna see it?</p>
+            <div class="button-group">
+                <button id="btn-yes" class="cute-btn" onclick="sayYes()">yesss!!</button>
+                <button id="btn-no" class="cute-btn btn-no" onclick="sayNo()">nooo</button>
+            </div>
+        </section>
+
+        <section id="page-no" class="page hidden">
+            <img src="snoopcry.jpeg" alt="Snoopy Sedih" class="cute-img wobble-anim">
+            <p>Why did you choose no? I'm sure you're going to like it, love!!</p>
+            <button class="cute-btn back-btn" onclick="goBack('page-intro')">backkk</button>
+        </section>
+
+        <section id="page-menu" class="page hidden">
+            <h1 class="title-font">Klik it to get your gift</h1>
+            <div class="menu-buttons">
+                <button class="round-btn heartbeat" onclick="openMenu('page-photos', '💐')">💐</button>
+                <button class="round-btn heartbeat" onclick="openMenu('page-music', '🎵')" style="animation-delay: 0.2s;">🎧</button>
+                <button class="round-btn heartbeat" onclick="openMenu('page-letter', '💌')" style="animation-delay: 0.4s;">❤️</button>
+            </div>
+            <div style="margin-top: 30px;">
+                <button class="cute-btn back-btn" onclick="goBack('page-intro')">Back</button>
+            </div>
+        </section>
+
+        <section id="page-letter" class="page hidden">
+            <h1 class="title-font title-blue">Love Letter</h1>
+            <div class="letter-paper">
+                <p>i don't think you fully understand how much you mean to me. having you in my life feels like something i never knew i needed until you came and changed everything so naturally. i love you in the softest way, in the quiet moments, in the way my heart feels at peace just knowing you're here. you're the kind of person people hope to find, and somehow... i get to call you mine. that alone makes me feel like the luckiest person alive.</p>
+                <p>There are so many things i could say about you, but none of them would ever feel enough. you're more than just someone i love — you're someone i'm thankful for. Someone i cherish, someone i never want to lose. if the world ever gets heavy on you, i hope you remember this: you have someone who loves you deeply, who appreciates you, and who feels incredibly lucky just to have you. and that someone is me.</p>
+            </div>
+            <button class="cute-btn back-btn" onclick="goBack('page-menu')">Back</button>
+        </section>
+
+        <section id="page-music" class="page hidden">
+            
+            <audio id="music-player" loop>
+                <source src="lagu.mp3" type="audio/mpeg">
+            </audio>
+
+            <h1 class="title-font title-blue">Best Part</h1>
+            
+            <div class="lyrics-box">
+                <div class="lyrics-content" id="lyrics-content">
+                    <p>Oh, hey</p>
+                    <p>You don't know, babe<br>When you hold me<br>And kiss me slowly<br>It's the sweetest thing<br>And it don't change<br>If I had it my way<br>You would know that you are</p>
+                    <p>You're the coffee that I need in the morning<br>You're my sunshine in the rain when it's pouring<br>Won't you give yourself to me?<br>Give it all, oh</p>
+                    <p>I just wanna see<br>I just wanna see how beautiful you are<br>You know that I see it, I know you're a star<br>Where you go, I'll follow, no matter how far<br>If life is a movie, know you're the best part, oh-ooh<br>You're the best part, oh-ooh<br>Best part</p>
+                    <p>It's this sunrise<br>And those brown eyes, yes<br>You're the one that I desire<br>When we wake up<br>And then we make love (Make love)<br>It makes me feel so nice</p>
+                    <p>You're my water when I'm stuck in the desert<br>You're the Tylenol I take when my head hurts<br>You're the sunshine on my life</p>
+                    <p>I just wanna see how beautiful you are<br>You know that I see it, I know you're a star<br>Where you go, I'll follow, no matter how far<br>If life is a movie, then you're the best part, oh<br>You're the best part, ooh<br>Best part</p>
+                    <p>If you love me, won't you say something?<br>If you love me, won't you?<br>Won't you?<br>If you love me, won't you say something?<br>If you love me, won't you?<br>Love me, won't you?<br>If you love me, won't you say something?<br>If you love me, won't you?<br>If you love me, won't you say something?<br>If you love me, won't you?<br>Love me, won't you?<br>If you love me, won't you say something?<br>If you love me, won't you?<br>If you love me, won't you say something?<br>If you love me, won't you?<br>Love me, won't you?</p>
+                </div>
+            </div>
+
+            <h2 class="title-font title-blue" style="font-size: 26px; margin-top: 15px;">
+                this song reminds me of you, like you're the best part of my life.
+            </h2>
+
+            <button class="cute-btn back-btn" onclick="goBack('page-menu')">Back</button>
+
+        </section>
+
+        <section id="page-photos" class="page hidden">
+            <div class="polaroid-container">
+                <div class="polaroid tilt-left">
+                    <img src="Korean1.jpeg" alt="Foto 1">
+                </div>
+                <div class="polaroid tilt-right">
+                    <img src="Korean2.jpeg" alt="Foto 2">
+                </div>
+            </div>
+            <h2 class="title-font bounce-in">eternal love ❤️</h2>
+            <p class="cursive-text">we are two hearts who chose to walk together. binding promise through meaningful glances.</p>
+            <p class="signature">archi & lucius</p>
+            <button class="cute-btn back-btn" onclick="goBack('page-menu')">BACK</button>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
